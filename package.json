@@ -1,0 +1,49 @@
+{
+  "name": "ai-dev-toolkit-mcp",
+  "version": "2.0.0",
+  "description": "Zero-dependency, offline-first MCP server & AI Agent toolkit for RFC 6238 TOTP 2FA codes, AI error diagnostics, troubleshooting guides, terminology pitfalls, official plan comparisons, and optional live price lookups.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ai-dev-toolkit-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "SKILL.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "test": "node --test test/tools.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agent",
+    "claude-code",
+    "cursor",
+    "codex",
+    "gemini",
+    "totp",
+    "2fa",
+    "troubleshooting",
+    "developer-tools",
+    "cherry-studio",
+    "workbuddy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShawnAtDusk/ai-dev-toolkit-mcp.git"
+  },
+  "homepage": "https://www.985ai.top/mcp",
+  "bugs": {
+    "url": "https://github.com/ShawnAtDusk/ai-dev-toolkit-mcp/issues"
+  }
+}
